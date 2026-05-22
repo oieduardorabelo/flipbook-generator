@@ -1,0 +1,27 @@
+### References
+
+Below is the list of Databricks, MLflow, LangChain, and Hugging Face docs I leaned on while putting this together. Every quoted phrase or API signature in the flipbook is sourced from one of these pages.
+
+- [Databricks Certified Generative AI Engineer Associate exam guide (Mar 2026)](https://www.databricks.com/learn/certification/generative-ai-engineer-associate)
+- [Mosaic AI Agent Framework — Databricks docs](https://docs.databricks.com/aws/en/generative-ai/agent-framework/)
+- [Author an agent with `ResponsesAgent` / `ChatAgent` — Databricks docs](https://docs.databricks.com/aws/en/generative-ai/agent-framework/author-agent)
+- [Log and register an agent — Databricks docs](https://docs.databricks.com/aws/en/generative-ai/agent-framework/log-agent)
+- [Foundation Model APIs — Databricks docs](https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/)
+- [Pay-per-token vs provisioned throughput — Databricks docs](https://docs.databricks.com/aws/en/machine-learning/foundation-models/)
+- [External models with AI Gateway — Databricks docs](https://docs.databricks.com/aws/en/generative-ai/external-models/)
+- [Mosaic AI Gateway guardrails — Databricks docs](https://docs.databricks.com/aws/en/ai-gateway/configure-ai-gateway-endpoints)
+- [Databricks Vector Search — Databricks docs](https://docs.databricks.com/aws/en/generative-ai/vector-search.html)
+- [Embedding model selection guidance — Databricks docs](https://docs.databricks.com/aws/en/generative-ai/pretrained-models.html)
+- [Genie Spaces overview — Databricks docs](https://docs.databricks.com/aws/en/genie/)
+- [Genie Conversation API — Databricks docs](https://docs.databricks.com/api/workspace/genie)
+- [`mlflow.genai.evaluate` — MLflow docs](https://mlflow.org/docs/latest/genai/eval-monitor/)
+- [MLflow GenAI scorers (Correctness, Groundedness, Safety) — MLflow docs](https://mlflow.org/docs/latest/genai/eval-monitor/scorers/)
+- [MLflow Tracing — MLflow docs](https://mlflow.org/docs/latest/llms/tracing/)
+- [`mlflow.langchain` flavor and autolog — MLflow docs](https://mlflow.org/docs/latest/llms/langchain/)
+- [`mlflow.pyfunc` for custom agents — MLflow docs](https://mlflow.org/docs/latest/python_api/mlflow.pyfunc.html)
+- [LangChain LCEL — LangChain docs](https://python.langchain.com/docs/concepts/lcel/)
+- [LangChain output parsers — LangChain docs](https://python.langchain.com/docs/concepts/output_parsers/)
+- [LangGraph multi-agent patterns — LangChain docs](https://langchain-ai.github.io/langgraph/concepts/multi_agent/)
+- [Llama Guard model card — Hugging Face](https://huggingface.co/meta-llama/Llama-Guard-3-8B)
+- [Hugging Face model card guidelines](https://huggingface.co/docs/hub/model-cards)
+- [Databricks Review App for human feedback — Databricks docs](https://docs.databricks.com/aws/en/generative-ai/agent-evaluation/review-app)

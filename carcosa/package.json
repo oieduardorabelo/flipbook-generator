@@ -1,0 +1,27 @@
+{
+  "name": "carcosa",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch server/index.ts",
+    "build": "vite build",
+    "start": "NODE_ENV=production tsx server/index.ts"
+  },
+  "dependencies": {
+    "h3": "2.0.1-rc.22",
+    "listhen": "1.10.0",
+    "nanoid": "5.1.11"
+  },
+  "devDependencies": {
+    "@types/node": "25.6.2",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.1",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tsx": "4.21.0",
+    "typescript": "6.0.3",
+    "vite": "8.0.11"
+  }
+}
